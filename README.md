@@ -1,5 +1,8 @@
 # linguistic_certainty_on_asset_ret
 
+*** Data folder is not included in repository because its
+contents are too large.
+
 Studies whether the certainty/uncertainty of language in financial news headlines
 relates to subsequent asset returns. News data: 1996–2019, per year.
 
